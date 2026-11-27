@@ -139,7 +139,7 @@ export default function TermsPage() {
           For questions about these terms, visit{" "}
           <a href="/contact">Contact Us</a>, email{" "}
           <a href="mailto:support@fareclassic.com">support@fareclassic.com</a>,
-          or call <a href="tel:+18889851220">+1-888-985-1220</a>.
+          or call <a href="tel:+18333326557">+1-833-332-6557</a>.
         </p>
       </section>
     </InformationPage>

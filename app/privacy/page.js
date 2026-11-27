@@ -52,7 +52,7 @@ export default function PrivacyPage() {
         <p>
           Email{" "}
           <a href="mailto:support@fareclassic.com">support@fareclassic.com</a>{" "}
-          or call <a href="tel:+18889851220">+1-888-985-1220</a>. Please do not
+          or call <a href="tel:+18333326557">+1-833-332-6557</a>. Please do not
           send sensitive personal or payment information in general messages.
         </p>
       </section>
@@ -70,14 +70,13 @@ export default function PrivacyPage() {
       <section>
         <h2>5. Cookies, analytics, and advertising</h2>
         <p>
-          FareClassic uses the Google tag with Google Ads to support advertising measurement. When you visit the
-          site, Google may use cookies or similar technologies and process
-          information such as your browser, device, and interactions with the
-          website for advertising-related purposes. Google processes this
-          information under its own privacy terms. You can manage or delete
-          cookies through your browser settings; blocking them may affect
-          related features. Where required by law, advertising technologies
-          should be used only with the necessary consent.
+          The current application code does not implement analytics or
+          advertising tracking scripts. We have not confirmed whether the
+          hosting environment or external services use cookies or similar
+          technologies independently. You can manage cookies through your
+          browser settings; disabling them may affect website functionality.
+          If these practices change, this policy should be updated and any
+          legally required consent obtained.
         </p>
       </section>
       <section>
@@ -150,7 +149,7 @@ export default function PrivacyPage() {
         <p>
           For privacy questions, visit <a href="/contact">Contact Us</a>, email{" "}
           <a href="mailto:support@fareclassic.com">support@fareclassic.com</a>,
-          or call <a href="tel:+18889851220">+1-888-985-1220</a>.
+          or call <a href="tel:+18333326557">+1-833-332-6557</a>.
         </p>
       </section>
     </InformationPage>

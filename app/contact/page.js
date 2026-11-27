@@ -21,7 +21,7 @@ export default function ContactPage() {
           shown in flight search, contact us by phone or email.
         </p>
         <div className={styles.contactCard}>
-          <p><strong>Phone:</strong> <a href="tel:+18889851220">+1-888-985-1220</a></p>
+          <p><strong>Phone:</strong> <a href="tel:+18333326557">+1-833-332-6557</a></p>
           <p><strong>Email:</strong> <a href="mailto:support@fareclassic.com">support@fareclassic.com</a></p>
           <p><strong>Address:</strong> 1340 Maryland Avenue, Tampa, Florida, 33602</p>
           <p><strong>Hours:</strong> Monday–Friday, 9 AM–6 PM.</p>

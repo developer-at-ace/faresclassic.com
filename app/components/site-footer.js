@@ -39,7 +39,7 @@ export default function SiteFooter() {
         <div className={styles.footerContact}>
           <h2>Contact</h2>
           
-          <a href="tel:+18889851220">+1-888-985-1220</a>
+          <a href="tel:+18333326557">+1-833-332-6557</a>
           <a href="mailto:support@fareclassic.com">support@fareclassic.com</a>
           <p>1340 Maryland Avenue, Tampa, Florida, 33602</p>
           <p>Monday–Friday, 9 AM–6 PM</p>
