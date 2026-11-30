@@ -205,6 +205,173 @@
   line-height: 1.06;
 }
 
+.heroActions {
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  gap: 8px;
+  width: min(720px, 100%);
+  margin: 17px auto 13px;
+}
+
+.heroCallButton,
+.heroPrimaryButton,
+.heroEmailButton {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 7px;
+  font-weight: 750;
+  transition: transform 160ms ease, background 160ms ease, border-color 160ms ease;
+}
+
+.heroCallButton:hover,
+.heroPrimaryButton:hover,
+.heroEmailButton:hover {
+  transform: translateY(-1px);
+}
+
+.heroCallButton {
+  flex: 1.25;
+  gap: 9px;
+  border: 1px solid rgb(255 255 255 / 70%);
+  border-radius: 999px;
+  background: #fff;
+  color: #17384a;
+  padding: 5px 7px 5px 14px;
+  text-align: left;
+  box-shadow: 0 5px 13px rgb(0 0 0 / 12%);
+}
+
+.heroCallButton span,
+.heroCallButton small,
+.heroCallButton b {
+  display: block;
+}
+
+.heroCallButton strong {
+  display: block;
+  margin-bottom: 2px;
+  color: #17384a;
+  font-size: 10px;
+  font-weight: 850;
+}
+
+.heroCallButton small {
+  margin-bottom: 2px;
+  color: #7a6850;
+  font-size: 8px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.heroCallButton b {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  min-height: 36px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: #f0c36e;
+  font-size: 12px;
+}
+
+.heroPrimaryButton,
+.heroEmailButton {
+  flex: 1;
+  gap: 7px;
+  color: #fff;
+  font-size: 11px;
+}
+
+.heroPrimaryButton {
+  border: 1px solid #d4aa5d;
+  background: #a86b16;
+}
+
+.heroPrimaryButton:hover {
+  background: #be7c1f;
+}
+
+.heroEmailButton {
+  border: 1px solid rgb(255 255 255 / 42%);
+  background: rgb(255 255 255 / 10%);
+  backdrop-filter: blur(4px);
+}
+
+.heroEmailButton:hover {
+  border-color: rgb(255 255 255 / 70%);
+  background: rgb(255 255 255 / 16%);
+}
+
+.callRibbon {
+  display: flex;
+  width: min(1312px, calc(100% - 48px));
+  min-height: 70px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin: 14px auto 0;
+  padding: 10px 12px 10px 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  background: #fff;
+  box-shadow: 0 5px 16px rgb(28 55 95 / 6%);
+}
+
+.callRibbon > div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #a86b16;
+}
+
+.callRibbon > div > span,
+.callRibbon > div small,
+.callRibbon > div b {
+  display: block;
+}
+
+.callRibbon > div small {
+  margin-bottom: 3px;
+  color: #738195;
+  font-size: 9px;
+}
+
+.callRibbon > div b {
+  color: #25364a;
+  font-size: 12px;
+}
+
+.callRibbon > a {
+  display: inline-flex;
+  min-height: 46px;
+  align-items: center;
+  gap: 9px;
+  padding: 5px 6px 5px 14px;
+  border: 1px solid #dde5ed;
+  border-radius: 999px;
+  color: #17384a;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.callRibbon > a b {
+  display: inline-flex;
+  min-height: 34px;
+  align-items: center;
+  padding: 0 13px;
+  border-radius: 999px;
+  background: #f0c36e;
+  font-size: 12px;
+}
+
+.mobileCallBar {
+  display: none;
+}
+
 .heroLead {
   margin: 13px auto 19px;
   color: #f5f2ea;
@@ -1036,6 +1203,76 @@
     letter-spacing: -1.1px;
   }
 
+  .heroActions {
+    width: min(560px, 100%);
+  }
+
+  .callRibbon {
+    width: calc(100% - 34px);
+    min-height: 64px;
+    margin-top: 10px;
+    padding: 8px 9px 8px 12px;
+  }
+
+  .callRibbon > div b {
+    font-size: 10px;
+  }
+
+  .callRibbon > a {
+    min-height: 42px;
+    gap: 6px;
+    padding-left: 10px;
+  }
+
+  .callRibbon > a b {
+    min-height: 30px;
+    padding: 0 9px;
+    font-size: 10px;
+  }
+
+  .mobileCallBar {
+    position: fixed;
+    z-index: 40;
+    right: 12px;
+    bottom: 12px;
+    display: flex;
+    min-height: 54px;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 12px;
+    border: 1px solid #d6ad62;
+    border-radius: 999px;
+    background: #17384a;
+    color: #fff;
+    box-shadow: 0 8px 24px rgb(10 30 45 / 24%);
+  }
+
+  .mobileCallBar > span,
+  .mobileCallBar small,
+  .mobileCallBar b {
+    display: block;
+  }
+
+  .mobileCallBar small {
+    margin-bottom: 2px;
+    color: #e6edf2;
+    font-size: 8px;
+  }
+
+  .mobileCallBar b {
+    color: #f0c36e;
+    font-size: 11px;
+  }
+
+  .heroCallButton {
+    flex: 1.2;
+  }
+
+  .heroPrimaryButton,
+  .heroEmailButton {
+    flex: 0.9;
+  }
+
   .heroLead {
     max-width: 440px;
     font-size: 11px;
@@ -1168,6 +1405,21 @@
 
   .hero h1 {
     font-size: 29px;
+  }
+
+  .heroActions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .heroCallButton {
+    grid-column: 1 / -1;
+  }
+
+  .heroCallButton,
+  .heroPrimaryButton,
+  .heroEmailButton {
+    min-height: 44px;
   }
 
   .heroLead {

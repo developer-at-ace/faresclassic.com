@@ -49,6 +49,7 @@ function Icon({ name, size = 18, className }) {
     globe: <><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18" /></>,
     compass: <><circle cx="12" cy="12" r="9" /><path d="m15.5 8.5-2.2 4.8-4.8 2.2 2.2-4.8 4.8-2.2Z" /></>,
     support: <><path d="M4 13v-2a8 8 0 0 1 16 0v2" /><path d="M4 13h3v6H6a2 2 0 0 1-2-2v-4ZM20 13h-3v6h1a2 2 0 0 0 2-2v-4ZM17 20c-1 1-2 1-4 1" /></>,
+    phone: <><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.8a2 2 0 0 1-.45 2.11L8.07 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.32 1.84.55 2.8.68A2 2 0 0 1 22 16.92Z" /></>,
     arrow: <><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></>,
     check: <path d="m5 12 4 4L19 6" />,
     clock: <><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></>,
@@ -85,7 +86,7 @@ export default function Home() {
         <section className={styles.hero}>
           <div className={styles.heroEyebrow}><span /> Independent flight search and travel information</div>
           <h1>Find flight options<br className={styles.desktopBreak} /> for your next trip.</h1>
-
+     
           <FlightSearch />
           <div className={styles.trustStats}>
             <div><Icon name="globe" /><span><b>Choose your airports</b><small>Search by city or airport</small></span></div>
@@ -93,6 +94,11 @@ export default function Home() {
             <div><Icon name="support" /><span><b>Book with the seller</b><small>Purchases happen outside this site</small></span></div>
           </div>
         </section>
+
+        <aside className={styles.callRibbon} aria-label="Call FareClassic">
+          <div><Icon name="support" size={18} /><span><small>Prefer to talk?</small><b>Fares and flight help from a real person</b></span></div>
+          <a href="tel:+18333326557"><span>Call now</span><b>+1-833-332-6557</b></a>
+        </aside>
 
         <section className={styles.capabilities} id="destinations">
           <div className={styles.sectionIntro}>
@@ -125,7 +131,7 @@ export default function Home() {
               <span className={styles.capabilityIcon}><Icon name="support" /></span>
               <h3>Need help with this site?</h3>
               <p>Our team can help with questions about FareClassic and its flight-search information.</p>
-              <a href="/contact">Contact our team <Icon name="arrow" size={13} /></a>
+              <a href="tel:+18333326557">Call +1-833-332-6557 <Icon name="arrow" size={13} /></a>
             </article>
           </div>
         </section>
@@ -198,6 +204,11 @@ export default function Home() {
           </div>
         </section>
       </main>
+
+      <a className={styles.mobileCallBar} href="tel:+18333326557" aria-label="Call FareClassic">
+        <Icon name="support" size={18} />
+        <span><small>Need flight help?</small><b>Call +1-833-332-6557</b></span>
+      </a>
 
       <SiteFooter />
     </div>
