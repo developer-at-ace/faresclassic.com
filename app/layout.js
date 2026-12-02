@@ -22,6 +22,29 @@ function gtag(){window.dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'AW-18579865309/8fg8CPO868MdEN39yJtF', {
   phone_conversion_number: '+1-833-332-6557'
+});
+function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') {
+      window.location = url;
+    }
+  };
+  gtag('event', 'conversion', {
+    send_to: 'AW-18579865309/HmSOCPzL6sMdEN39yJtF',
+    value: 1.0,
+    currency: 'USD',
+    event_callback: callback
+  });
+  return false;
+}
+document.addEventListener('click', function(event) {
+  var link = event.target instanceof Element
+    ? event.target.closest('a[href^="tel:"]')
+    : null;
+  if (link) {
+    event.preventDefault();
+    gtag_report_conversion(link.href);
+  }
 });`}
       </Script>
       <Script
